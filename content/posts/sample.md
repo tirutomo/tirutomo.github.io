@@ -1,7 +1,7 @@
 ---
 title: "記事テンプレート"
 date: 2026-03-08
-draft: true
+draft: false
 summary: "新しい記事を作成するときのテンプレートです。"
 ---
 
