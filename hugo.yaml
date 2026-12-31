@@ -11,6 +11,8 @@ enableEmoji: true
 pagination:
   pagerSize: 10
 
+copyright: '© 2027 [Tirutomo](https://tirutomo.github.io/)'
+
 params:
   env: production
   description: "日々のメモや技術記事を書くブログ"
@@ -25,7 +27,7 @@ params:
     Title: "Tirutomo"
     Content: "日々のメモや技術記事を書くブログ"
   socialIcons:
-    - name: x
+    - name: twitter
       url: "https://x.com/Tiruno_Tomoki"
     - name: github
       url: "https://github.com/tirutomo"
