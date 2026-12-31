@@ -16,10 +16,10 @@ params:
   description: "日々のメモや技術記事を書くブログ"
   author: "Tirutomo"
   defaultTheme: auto
+  ShowPostNavLinks: false
   ShowReadingTime: true
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
-  ShowPostNavLinks: true
   ShowToc: true
   homeInfoParams:
     Title: "Tirutomo"
