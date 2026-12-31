@@ -1,0 +1,65 @@
+baseURL: "https://tirutomo.github.io/"
+languageCode: "ja-jp"
+title: "Tirutomo"
+theme: ["PaperMod"]
+
+defaultContentLanguage: ja
+hasCJKLanguage: true
+enableRobotsTXT: true
+enableEmoji: true
+
+pagination:
+  pagerSize: 10
+
+params:
+  env: production
+  description: "日々のメモや技術記事を書くブログ"
+  author: "Tirutomo"
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowPostNavLinks: true
+  ShowToc: true
+  homeInfoParams:
+    Title: "Tirutomo"
+    Content: "日々のメモや技術記事を書くブログ"
+  socialIcons:
+    - name: x
+      url: "https://x.com/Tiruno_Tomoki"
+    - name: github
+      url: "https://github.com/tirutomo"
+
+menu:
+  main:
+    - identifier: home
+      name: Home
+      url: /
+      weight: 10
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 20
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 30
+
+taxonomies:
+  category: categories
+  tag: tags
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: false
+  highlight:
+    codeFences: true
+    noClasses: false
+    style: monokai
